@@ -1,5 +1,7 @@
 # 部署与发布步骤
 
+当前已部署地址：https://aiping-evidence-faithful-writing-agent-otxnkshtnkv6wm9vff8xrg.streamlit.app/
+
 目标：把本项目变成一个公开可访问的 HTTPS 网页，然后把该 URL 填到 AgentStore 的 /publish。
 
 ## 路线 A：Streamlit Community Cloud（推荐起步）

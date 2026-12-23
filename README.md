@@ -2,6 +2,8 @@
 
 一个可公开部署的中文科研写作 Agent：输入**研究记录 / 证据清单**与**待修订稿件**，删除无依据的空泛防御性表达，同时保留真实研究边界、数字、区间、阴性结果、引语与锁定文本，并输出修改说明、边界清单与材料不确定项。
 
+公开访问地址：https://aiping-evidence-faithful-writing-agent-otxnkshtnkv6wm9vff8xrg.streamlit.app/
+
 公开仓库：https://github.com/liyan568/aiping-evidence-faithful-writing-agent
 
 本项目是 AI Ping AgentStore 的上架准备版本，核心逻辑来自本人此前提交的科研写作 Skill：
@@ -26,7 +28,7 @@ app.py                       Streamlit 界面
 core.py                      模型调用、JSON 解析、结果规范化和机械校验
 prompts/system_prompt.md     证据优先修订系统提示词
 examples/                    合成示例（非真实论文）
-assets/                      封面图标与产品展示图（screenshots/preview_*.png 为本地演示模式界面预览）
+assets/                      封面图标与公开部署页面截图（screenshots/01–05，使用合成示例）
 tests/test_core.py           离线单元测试
 requirements.txt             Python 依赖
 .streamlit/secrets.toml.example
@@ -34,7 +36,7 @@ DEPLOYMENT.md                部署步骤
 PUBLISH_CHECKLIST.md         AgentStore /publish 填写文案与检查表
 ```
 
-> 说明：assets/screenshots/preview_*.png 是在本地演示模式（不调用真实模型）下截取的界面预览，用于展示页面结构；正式上架前建议在真实部署并配置 API Key 后重新截取不含演示提示的界面图。
+> 说明：assets/screenshots/01–05 是从公开部署页面使用合成示例截取的真实界面图，不含密钥或真实用户材料。
 
 ## 本地运行
 

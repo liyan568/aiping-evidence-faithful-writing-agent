@@ -4,15 +4,16 @@
 
 ## 1. 发布前先有公开访问地址
 
-先按 [DEPLOYMENT.md](./DEPLOYMENT.md) 部署，获得类似 `https://evidence-faithful-writing.streamlit.app` 的公开 HTTPS 地址。  
-**没有公开 URL 就不要提交 /publish 表单。**
+当前已部署的公开 HTTPS 地址：https://aiping-evidence-faithful-writing-agent-otxnkshtnkv6wm9vff8xrg.streamlit.app/
+
+部署步骤仍记录在 [DEPLOYMENT.md](./DEPLOYMENT.md)。
 
 ## 2. 表单逐项填写
 
 ### 01 基本信息
 
 - **Agent 名称**：证据保真科研写作助手
-- **访问地址**：填你的公开 HTTPS 地址（部署完成后替换）
+- **访问地址**：https://aiping-evidence-faithful-writing-agent-otxnkshtnkv6wm9vff8xrg.streamlit.app/
 - **功能简介**（可直接复制，约 150 字，满足 10–2000 字符）：
 
 > 面向科研论文写作的 AI 编辑助手：依据研究记录修订 Discussion / Abstract，删除无依据的空泛防御、堆叠模糊语和过度声称后补偿式否认，同时保留真实研究边界、数字、区间、阴性结果、引语与锁定文本，并给出可审计的修改说明与材料不确定项。
@@ -24,7 +25,7 @@
 
 - **封面图标**：上传 `assets/cover_icon.png`（1:1，512×512，不含第三方校徽/商标）
 - **产品展示图**（1–5 张，建议 16:9；必须使用真实界面，不要 P 假界面）：
-  > `assets/screenshots/preview_*.png` 目前是在本地演示模式下截取的界面预览（图中有演示模式提示）；正式提交前请在公开部署并配置 API Key 后，用真实界面重新截取 / 替换。
+  > 已从公开部署页面使用合成示例截取 5 张真实界面图，可直接上传：`assets/screenshots/01_home.png`, `assets/screenshots/02_example_input.png`, `assets/screenshots/03_result_text.png`, `assets/screenshots/04_mechanical_checks.png`, `assets/screenshots/05_boundaries.png`。图中不含 API Key 或真实用户材料。
   1. 首页：产品定位 + 研究记录/待修订稿件输入区
   2. 合成示例输入后的界面（不要出现真实个人/未发表论文）
   3. 修订结果：修订稿、机械校验（数字与锁定文本）和下载按钮
